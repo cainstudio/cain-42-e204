@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "e204",
+ "files": {
+  "E204_PUBLICATION_AUDIT_LIVE.json": "de7afd3e8b3b99458d2e47c260323c99207796d5d1d6590559833b3a3f079588",
+  "E204_EVIDENCE_MANIFEST.json": "0a5ee0bb3b7edc4c091dd9ebc6709dd6debb617f5937c6930c968caffc8a2fa6",
+  "IP_MANIFEST.json": "eb7cac875a4b14d9672af2ada60eca35c1d00aeb07e1846f56243a0bcdd05a13",
+  "rsi-ip.json": "437b4e95ea72583022a6d87b2f3d2b2f5b23ec64f7269e797de7a5b8bc334e27",
+  "e204-snapshot.json": "437b4e95ea72583022a6d87b2f3d2b2f5b23ec64f7269e797de7a5b8bc334e27",
+  "E204_VERIFICATION_RESULTS.json": "b231d54f75ed8b4d0b6748d6b66dd12677a8b1ab0b84e3aa0443bc2f001a2518",
+  "bundle/IP_MANIFEST.json": "32794af98f2fd356fba49aff2ada5d7259ec05f9363e1e38e34f2fd96c287232",
+  "bundle/verify_e204_offline.py": "4431b79b940b11eb75e78b29372774811ac3cd592d4d1956a6a6e8ce7dfaffbd",
+  "bundle/E204_FINAL_REPORT.md": "b377c2f99d63e88a64aff4e2dba445ecedfb82fcad2ff103fad43c7934e1bc9e",
+  "bundle/E204_MANIFEST.json": "0a5ee0bb3b7edc4c091dd9ebc6709dd6debb617f5937c6930c968caffc8a2fa6",
+  "bundle/PUBLICATION.json": "de7afd3e8b3b99458d2e47c260323c99207796d5d1d6590559833b3a3f079588",
+  "bundle/E204_OMEGA_SEAL.json": "85ba74f864703a8178d076c5d3ead8f165d85796f209afad45c8a46c0fa725fa",
+  "bundle/E204_SIGNED_BODY.json": "de2e223abe1428d8163f42d8b11a224d4b24004551c5024c5d25eb784d45d697"
+ },
+ "count": 13
+}
